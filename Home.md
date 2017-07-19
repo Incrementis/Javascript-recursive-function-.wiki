@@ -60,5 +60,3 @@ The binary tree will be traversed with the help of a recursive function. The Use
 There is also a broken version of the searching which visualizes an _**Uncaught ReferenceError**_.
 
 Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
-
-STILL IN WORK!!
