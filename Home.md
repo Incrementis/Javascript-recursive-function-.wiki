@@ -35,7 +35,7 @@ var f = function Any()
     alert("Hello");
 }
 
-//Shouldn´t work!
+//Shouldn´t work! - Uncaught ReferenceError
 Any();
 
 ```
@@ -54,5 +54,11 @@ Any();
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-recursive-function-/blob/master/wiki_images/Figure1.jpg)
+
+The binary tree will be traversed with the help of a recursive function. The User decides which knot should be searched for.
+There is also a broken version of the searching which visualizes an _**Uncaught ReferenceError**_.
+
+Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
 
 STILL IN WORK!!
