@@ -28,7 +28,7 @@ recursiveFunction(5);
 ```
 The code above is decrementing a given number until it reaches _**0**_.
 
-It is important to note that the following calls of a function in Javascript should not work:
+It is important to note that the following call of a function in Javascript should not work:
 ```javascript
 var f = function Any()
 {
